@@ -1,7 +1,7 @@
 ---
 title: Finding quiet light in a loud world
 date: 2026-09-12
-category: Visual journal
+category: Visual
 image: /images/post_4.jpeg
 slug: quiet-light
 excerpt: A slower approach to portraits, built around honest connection and soft afternoon light.
