@@ -44,10 +44,6 @@ export default function FullScreenHorizontalSlider({ data }) {
               role="img"
               aria-label={item.alt || item.title || "Imai Photo"}
             >
-              <a className="cs-hero_link" />
-              <Div className="cs-hero_text">
-                <h2 className="cs-hero_title">{parse(item.title)}</h2>
-              </Div>
             </Div>
           </SwiperSlide>
         ))}

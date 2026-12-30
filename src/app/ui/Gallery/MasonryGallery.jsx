@@ -139,17 +139,7 @@ function GalleryContent() {
                   <Div className="cs-lightbox_item">
                     <ProgressiveImage item={item} />
                   </Div>
-                  <Div className="cs-portfolio_hover" />
                   <span className="cs-plus" aria-hidden="true" />
-                  <Div
-                    className="cs-portfolio_bg cs-bg"
-                    style={{ backgroundImage: `url("${item.previewUrl || item.url}")` }}
-                  />
-                  <Div className="cs-portfolio_info">
-                    <Div className="cs-portfolio_info_bg cs-accent_bg" />
-                    <h2 className="cs-portfolio_title">{item.title}</h2>
-                    <Div className="cs-portfolio_subtitle">{item.description}</Div>
-                  </Div>
                 </Div>
               </a>
             ))}
